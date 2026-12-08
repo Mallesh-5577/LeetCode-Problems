@@ -1,15 +1,16 @@
 class Solution(object):
     def firstUniqChar(self, s):
+        d = {}
 
-        dic1={}
-
-        for char in s:
-            if char not in dic1:
-                dic1[char]=1
+        for key in s:
+            if key not in d:
+                d[key] = 1
             else:
-                dic1[char]+=1
-        
+                d[key]+=1
+            
         for i in range(len(s)):
-            if dic1[s[i]]==1:
+            if d[s[i]]==1:
                 return i
-        return -1
+                break
+        else:
+            return -1
