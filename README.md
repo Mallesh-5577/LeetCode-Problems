@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1748-sum-of-unique-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2974-minimum-number-game](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0506-relative-ranks) |
+| [2974-minimum-number-game](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 ## Quicksort
 |  |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0506-relative-ranks) |
+| [2974-minimum-number-game](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2974-minimum-number-game](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 ## Number Theory
 |  |
 | ------- |
