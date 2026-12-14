@@ -1,15 +1,14 @@
 class Solution(object):
     def countDigits(self, num):
-        """
-        :type num: int
-        :rtype: int
-        """
+
         n = num
         count = 0
 
-        while n>0:
-            digit = n%10
-            if num%digit == 0:
+        while num>0:
+            digit = num%10
+            if n%digit==0:
                 count+=1
-            n = n//10
+            
+            num = num//10
+        
         return count
