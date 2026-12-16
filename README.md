@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0704-binary-search) |
 | [1512-number-of-good-pairs](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1748-sum-of-unique-elements) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -211,4 +212,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0175-combine-two-tables) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
