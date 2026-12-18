@@ -4,14 +4,13 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        s1=""
+        s1 = ""
         for i in range(len(s)):
             if s[i].isalnum():
-                s1=s1+s[i]
-        s2=s1.lower()
-        s3=s2[::-1]
-
-        if s2==s3:
+                s1+=s[i]
+        
+        rev = s1[::-1]
+        if rev.lower()==s1.lower():
             return True
         else:
             return False
