@@ -5,10 +5,17 @@ class Solution(object):
         :rtype: int
         """
 
-        k = 1
-        for i in range(1, len(nums)):
-            if nums[i-1] != nums[i]:
-                nums[k] = nums[i]
-                k += 1
-        return k
+        dup = []
+        not_dup = []
+        count=1
+        for i in range(len(nums)-1):
+            if nums[i]==nums[i+1]:
+                dup.append(nums[i])
+            else:
+                not_dup.append(nums[i])
+                count+=1
+        not_dup.append(nums[-1])
+
+        nums[:len(not_dup)] = not_dup
+        return len(not_dup)
         
