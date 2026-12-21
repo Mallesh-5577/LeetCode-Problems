@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0704-binary-search) |
+| [0977-squares-of-a-sorted-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1512-number-of-good-pairs](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/1748-sum-of-unique-elements) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0443-string-compression](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0443-string-compression) |
+| [0977-squares-of-a-sorted-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0506-relative-ranks) |
+| [0977-squares-of-a-sorted-array](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [2974-minimum-number-game](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Mallesh-5577/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 ## Quicksort
